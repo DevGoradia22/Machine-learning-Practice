@@ -22,4 +22,4 @@ def cross_entropy(logits:np.ndarray,targets:np.ndarray)->float:
     
     shifted=scores-scores.max(axis=1,keepdims=True)
     logprob=shifted-np.log(np.exp(shifted).sum(axis=1,keepdims=True))
-    return (-logprob[np.arrange(scores.shape[0]),labels].mean())
+    return (-logprob[np.arange(scores.shape[0]),labels].mean())
